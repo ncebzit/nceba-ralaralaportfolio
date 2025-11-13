@@ -1,15 +1,16 @@
 import { PieChart, BarChart2, TrendingUp } from "lucide-react";
+import { Link } from "wouter";
 
 export default function ProjectsSection() {
   const projects = [
     {
-      title: "Retail Sales Dashboard... Coming Soon...",
+      title: "Retail Sales Dashboard",
       description: "Pivot tables, Power Query cleaning, monthly revenue & profit analysis.",
       icon: PieChart,
       iconColor: "text-amber-500",
       gradient: "from-amber-900/20 to-teal-900/20",
       links: [
-        { label: "View", href: "#" },
+        { label: "View", href: "/dashboard" },
         { label: "Source", href: "#" },
       ],
     },
@@ -59,9 +60,15 @@ export default function ProjectsSection() {
                 <p className="text-gray-400 text-sm mb-4">{project.description}</p>
                 <div className="flex gap-2">
                   {project.links.map((link, linkIndex) => (
-                    <a key={linkIndex} href={link.href} className="btn-secondary-sm">
-                      {link.label}
-                    </a>
+                    link.href.startsWith("/") ? (
+                      <Link key={linkIndex} href={link.href} className="btn-secondary-sm">
+                        {link.label}
+                      </Link>
+                    ) : (
+                      <a key={linkIndex} href={link.href} className="btn-secondary-sm">
+                        {link.label}
+                      </a>
+                    )
                   ))}
                 </div>
               </div>

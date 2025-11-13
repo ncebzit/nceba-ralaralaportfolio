@@ -46,3 +46,8 @@
 
 ## Updates
 - [x] Add actual CV PDF file for download functionality
+
+## Dashboard Integration
+- [x] Add Retail Sales Dashboard HTML file
+- [x] Create dashboard view page/route
+- [x] Link dashboard from Projects section
