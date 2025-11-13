@@ -172,12 +172,13 @@ export default function ContactSection() {
             </div>
             <div>
               <h4 className="text-sm font-semibold text-gray-400 mb-2">RESUME</h4>
-              <button
-                onClick={() => toast.info("CV download feature coming soon!")}
+              <a
+                href="/Nceba_Ralarala_CV.pdf"
+                download="Nceba_Ralarala_CV.pdf"
                 className="btn-secondary w-full"
               >
                 <Download className="w-5 h-5 mr-2" /> Download CV
-              </button>
+              </a>
             </div>
           </div>
         </div>

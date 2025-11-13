@@ -43,3 +43,6 @@
 - [x] Add CompTIA Data+ certification badge image
 - [x] Configure app logo and title
 - [x] Add proper meta tags and SEO
+
+## Updates
+- [x] Add actual CV PDF file for download functionality
