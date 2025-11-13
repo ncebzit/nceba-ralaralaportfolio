@@ -51,3 +51,8 @@
 - [x] Add Retail Sales Dashboard HTML file
 - [x] Create dashboard view page/route
 - [x] Link dashboard from Projects section
+
+## GitHub Repository
+- [ ] Create GitHub repository "nceba-ralaralaportfolio"
+- [ ] Push project code to GitHub
+- [ ] Verify repository is public and accessible
